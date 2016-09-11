@@ -1,1 +1,1 @@
-Welcome to the shop wiki!
+Welcome to the FlyMyShop wiki!
